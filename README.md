@@ -565,6 +565,20 @@ This project is licensed under the [MIT License](LICENSE).
 
 <!-- showcase:start -->
 
+## Research Report
+
+**RESTful Inventory API with Optimistic Concurrency and Audit Trails**
+
+_A study of stock-movement consistency, JWT authorization, and reporting throughput on a 500k-SKU corpus_
+
+A self-contained research-grade report (Abstract, Introduction, Research Problem, Research Questions, Literature Review, Research Method, Data Description, Analysis, Discussion, Conclusion, Future Work, References) is published with this repository.
+
+[Read the full report (PDF)](docs/research_report.pdf)
+
+**Keywords:** REST API, optimistic concurrency, JWT, audit trail, inventory management
+
+![Research metrics](docs/research_metrics.png)
+
 ## Architecture
 
 ```mermaid
