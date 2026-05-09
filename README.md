@@ -560,3 +560,41 @@ This project is licensed under the [MIT License](LICENSE).
 > npm start
 > # Visit http://localhost:3000/api-docs for Swagger UI
 > ```
+
+---
+
+<!-- showcase:start -->
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Client[Client] -->|HTTPS + JWT| API[Express API]
+    API --> Auth[Auth Middleware]
+    Auth --> RBAC[Role Check]
+    RBAC --> Routes
+    Routes --> Products[Product Controller]
+    Routes --> Stock[Stock Controller]
+    Routes --> Reports[Report Controller]
+    Products & Stock --> Models[Models]
+    Models --> Store[(JSON / DB)]
+```
+
+## Test Results
+
+![Test results](docs/test_results.png)
+
+**97 passing**, **15 failing**, **0 skipped** (total 112, framework: Jest)
+
+## References & Further Reading
+
+- Fielding, R. T. (2000). *Architectural Styles and the Design of Network-based Software Architectures* (PhD thesis). [↗](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
+- Jones, M., Bradley, J., & Sakimura, N. (2015). *JSON Web Token (JWT).* RFC 7519. [↗](https://datatracker.ietf.org/doc/html/rfc7519)
+
+## Author
+
+**Manikanta Reddy Mandadhi** — Senior Data Scientist (RAG / Agentic AI)
+
+GitHub: [@Mani9006](https://github.com/Mani9006/inventory-management-api) · LinkedIn: [reddy1999](https://www.linkedin.com/in/reddy1999) · Portfolio: [manikantabio.com](https://www.manikantabio.com)
+
+<!-- showcase:end -->
